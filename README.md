@@ -28,9 +28,8 @@ SmurfGame/
 │
 ├── Services/
 │   └── GameManager.cs       # Toute la logique de jeu (déplacement, combats, items…)
-│
-└── SmurfGame.puml           # Diagramme UML PlantUML
-```
+
+
 
 ---
 
