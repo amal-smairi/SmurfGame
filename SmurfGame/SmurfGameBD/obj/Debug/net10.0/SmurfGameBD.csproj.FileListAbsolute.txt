@@ -1,0 +1,14 @@
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\bin\Debug\net10.0\SmurfGameBD.deps.json
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\bin\Debug\net10.0\SmurfGameBD.runtimeconfig.json
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\bin\Debug\net10.0\SmurfGameBD.dll
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\bin\Debug\net10.0\SmurfGameBD.pdb
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\SmurfGameBD.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\SmurfGameBD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\SmurfGameBD.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\SmurfGameBD.AssemblyInfo.cs
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\SmurfGameBD.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\SmurfGameBD.dll
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\refint\SmurfGameBD.dll
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\SmurfGameBD.pdb
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\SmurfGameBD.genruntimeconfig.cache
+C:\Users\USER\source\repos\SmurfGame\SmurfGameBD\obj\Debug\net10.0\ref\SmurfGameBD.dll
