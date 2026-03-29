@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <AssemblyName>SmurfControlLibrary</AssemblyName>
+    <RootNamespace>SmurfControlLibrary</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="images\smurf_bas.png" />
+    <EmbeddedResource Include="images\smurf_droite.png" />
+    <EmbeddedResource Include="images\smurf_gauche.png" />
+    <EmbeddedResource Include="images\smurf_haut.png" />
+  </ItemGroup>
+</Project>
