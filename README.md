@@ -14,7 +14,7 @@ SmurfGame_Solution/
     ├── sounds/             ← Effets sonores (optionnels)
     ├── Form1.cs            ← Dashboard (Ajouter entités)
     ├── Form2.cs            ← Vue base de données
-    ├── GameGridForm.cs     ← 🎮 JEU PRINCIPAL (style Pac-Man)
+    ├── GameGridForm.cs     ← 🎮 JEU PRINCIPAL 
     └── LeaderboardForm.cs  ← Tableau des scores
 ```
 
