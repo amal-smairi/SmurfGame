@@ -21,7 +21,9 @@ namespace SmurfGameBD.Model
         [Display(Name = "Position Y")]
         public int PositionY { get; set; }
 
-
+        // Propriété commune pour tous les items (soin unitaire)
+        [Range(0, 100)]
+        public int PointsDeSoin { get; set; } = 0;
 
         // Foreign Key
         public int? SmurfId { get; set; }

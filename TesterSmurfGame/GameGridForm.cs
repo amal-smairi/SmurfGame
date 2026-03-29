@@ -964,7 +964,7 @@ namespace TesterSmurfGame
                 GameManager.AddItem(new Berry { PositionX = 0, PositionY = 0, PointsDeSoin = rng.Next(1, 11) });
             GameManager.AddItem(new RedPotion { PositionX = 0, PositionY = 0, PointsDeSoin = rng.Next(10, 51) });
             if (currentLevel >= 2)
-                GameManager.AddItem(new BluePotion { PositionX = 0, PositionY = 0, PointsDeSoinGlobal = rng.Next(1, 21) });
+                GameManager.AddItem(new BluePotion { PositionX = 0, PositionY = 0, PointsDeSoin = rng.Next(1, 21) });
 
             // Nombre d'ennemis: 1-2 spiders, 0-1 buzzfly par niveau
             for (int i = 0; i < 1 + currentLevel / 3; i++)

@@ -7,12 +7,6 @@ namespace SmurfGameBD.Model
 {
     public class RedPotion : Item
     {
-        [Range(10, 50)]
-        [Display(Name = "Points de soin")]
-        public int PointsDeSoin { get; set; }
-
-
-
-
+        // PointsDeSoin hérité de Item (10-50 pour RedPotion)
     }
 }

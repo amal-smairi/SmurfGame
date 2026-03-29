@@ -98,10 +98,17 @@ namespace SmurfGameBD.Services
 
         public static int ComputeScore(int itemsCollected, int level, int hpRestant, int secondsElapsed)
         {
-            int baseScore   = itemsCollected * 50;
-            int levelBonus  = level * 100;
-            int hpBonus     = hpRestant * 2;
-            int timeBonus   = Math.Max(0, 300 - secondsElapsed) * level;
+            // Formule de calcul de score :
+            // - Base : chaque item vaut 50 pts
+            // - Bonus niveau : 100 pts × niveau
+            // - Bonus santé : 2 pts par point de vie restant
+            // - Bonus temps : pts de temps restants (max 300s) × niveau
+
+            int baseScore   = itemsCollected * 50;                              // Items basiques
+            int levelBonus  = level * 100;                                      // Bonus niveau
+            int hpBonus     = Math.Max(0, Math.Min(100, hpRestant)) * 2;        // Bonus HP (0-100)
+            int timeBonus   = Math.Max(0, 300 - secondsElapsed) * level;        // Bonus temps résidue
+
             return baseScore + levelBonus + hpBonus + timeBonus;
         }
 
@@ -128,7 +135,7 @@ namespace SmurfGameBD.Services
                     s.PointsDeVie = Math.Min(100, s.PointsDeVie + rp.PointsDeSoin * 2);
             else if (item is BluePotion bp)
                 foreach (var c in db.Creatures.ToList())
-                    c.PointsDeVie = Math.Min(100, c.PointsDeVie + bp.PointsDeSoinGlobal);
+                    c.PointsDeVie = Math.Min(100, c.PointsDeVie + bp.PointsDeSoin);
             db.SaveChanges();
         }
 
@@ -151,7 +158,7 @@ namespace SmurfGameBD.Services
 
             if (level >= 2)
                 AddItem(new BluePotion { PositionX=rand.Next(-10,11), PositionY=rand.Next(-10,11),
-                    PointsDeSoinGlobal=rand.Next(1, 21) });
+                    PointsDeSoin=rand.Next(1, 21) });
 
             // Bugs (croissance progressive de la difficulté)
             int nbSpiders  = 1 + (level / 3);

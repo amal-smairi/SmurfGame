@@ -4022,11 +4022,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\amals\\Desktop\\1\\SmurfGame\\SmurfGame.csproj",
+      "projectUniqueName": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfGame\\SmurfGame.csproj",
       "projectName": "SmurfGame",
-      "projectPath": "C:\\Users\\amals\\Desktop\\1\\SmurfGame\\SmurfGame.csproj",
+      "projectPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfGame\\SmurfGame.csproj",
       "packagesPath": "C:\\Users\\amals\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\amals\\Desktop\\1\\SmurfGame\\obj\\",
+      "outputPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfGame\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

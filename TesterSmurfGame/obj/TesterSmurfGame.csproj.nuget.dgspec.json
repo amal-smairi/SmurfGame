@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\amals\\Desktop\\1\\TesterSmurfGame\\TesterSmurfGame.csproj": {}
+    "C:\\Users\\amals\\Desktop\\SmurfGame\\TesterSmurfGame\\TesterSmurfGame.csproj": {}
   },
   "projects": {
-    "C:\\Users\\amals\\Desktop\\1\\SmurfControlLibrary\\SmurfControlLibrary.csproj": {
+    "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfControlLibrary\\SmurfControlLibrary.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\amals\\Desktop\\1\\SmurfControlLibrary\\SmurfControlLibrary.csproj",
+        "projectUniqueName": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfControlLibrary\\SmurfControlLibrary.csproj",
         "projectName": "SmurfControlLibrary",
-        "projectPath": "C:\\Users\\amals\\Desktop\\1\\SmurfControlLibrary\\SmurfControlLibrary.csproj",
+        "projectPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfControlLibrary\\SmurfControlLibrary.csproj",
         "packagesPath": "C:\\Users\\amals\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\amals\\Desktop\\1\\SmurfControlLibrary\\obj\\",
+        "outputPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfControlLibrary\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -72,14 +72,14 @@
         }
       }
     },
-    "C:\\Users\\amals\\Desktop\\1\\SmurfGame\\SmurfGame.csproj": {
+    "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfGame\\SmurfGame.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\amals\\Desktop\\1\\SmurfGame\\SmurfGame.csproj",
+        "projectUniqueName": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfGame\\SmurfGame.csproj",
         "projectName": "SmurfGame",
-        "projectPath": "C:\\Users\\amals\\Desktop\\1\\SmurfGame\\SmurfGame.csproj",
+        "projectPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfGame\\SmurfGame.csproj",
         "packagesPath": "C:\\Users\\amals\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\amals\\Desktop\\1\\SmurfGame\\obj\\",
+        "outputPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfGame\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -154,14 +154,14 @@
         }
       }
     },
-    "C:\\Users\\amals\\Desktop\\1\\TesterSmurfGame\\TesterSmurfGame.csproj": {
+    "C:\\Users\\amals\\Desktop\\SmurfGame\\TesterSmurfGame\\TesterSmurfGame.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\amals\\Desktop\\1\\TesterSmurfGame\\TesterSmurfGame.csproj",
+        "projectUniqueName": "C:\\Users\\amals\\Desktop\\SmurfGame\\TesterSmurfGame\\TesterSmurfGame.csproj",
         "projectName": "TesterSmurfGame",
-        "projectPath": "C:\\Users\\amals\\Desktop\\1\\TesterSmurfGame\\TesterSmurfGame.csproj",
+        "projectPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\TesterSmurfGame\\TesterSmurfGame.csproj",
         "packagesPath": "C:\\Users\\amals\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\amals\\Desktop\\1\\TesterSmurfGame\\obj\\",
+        "outputPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\TesterSmurfGame\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -182,11 +182,11 @@
           "net8.0-windows7.0": {
             "targetAlias": "net8.0-windows",
             "projectReferences": {
-              "C:\\Users\\amals\\Desktop\\1\\SmurfControlLibrary\\SmurfControlLibrary.csproj": {
-                "projectPath": "C:\\Users\\amals\\Desktop\\1\\SmurfControlLibrary\\SmurfControlLibrary.csproj"
+              "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfControlLibrary\\SmurfControlLibrary.csproj": {
+                "projectPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfControlLibrary\\SmurfControlLibrary.csproj"
               },
-              "C:\\Users\\amals\\Desktop\\1\\SmurfGame\\SmurfGame.csproj": {
-                "projectPath": "C:\\Users\\amals\\Desktop\\1\\SmurfGame\\SmurfGame.csproj"
+              "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfGame\\SmurfGame.csproj": {
+                "projectPath": "C:\\Users\\amals\\Desktop\\SmurfGame\\SmurfGame\\SmurfGame.csproj"
               }
             }
           }

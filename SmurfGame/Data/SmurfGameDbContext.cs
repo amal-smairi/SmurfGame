@@ -1,5 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using SmurfGameBD.Model;
+using System;
+using System.Collections.Generic;
+using System.Text;
 
 namespace SmurfGameBD.Data
 {
@@ -7,12 +10,14 @@ namespace SmurfGameBD.Data
     {
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            // ===== Héritage Creature : TPH =====
             modelBuilder.Entity<Creature>()
                 .HasDiscriminator<string>("CreatureType")
                 .HasValue<Smurf>("Smurf")
                 .HasValue<Spider>("Spider")
                 .HasValue<BzzFly>("BzzFly");
 
+            // ===== Héritage Item : TPH =====
             modelBuilder.Entity<Item>()
                 .HasDiscriminator<string>("ItemType")
                 .HasValue<Berry>("Berry")
@@ -26,21 +31,20 @@ namespace SmurfGameBD.Data
                .IsRequired(false);
         }
 
-        public DbSet<Creature>    Creatures    { get; set; }
-        public DbSet<Smurf>       Smurfs       { get; set; }
-        public DbSet<Bug>         Bugs         { get; set; }
-        public DbSet<Spider>      Spiders      { get; set; }
-        public DbSet<BzzFly>      BzzFlies     { get; set; }
-        public DbSet<Item>        Items        { get; set; }
-        public DbSet<Berry>       Berries      { get; set; }
-        public DbSet<RedPotion>   RedPotions   { get; set; }
-        public DbSet<BluePotion>  BluePotions  { get; set; }
+        public DbSet<Creature> Creatures { get; set; }
+        public DbSet<Smurf> Smurfs { get; set; }
+        public DbSet<Bug> Bugs { get; set; }
+        public DbSet<Spider> Spiders { get; set; }
+        public DbSet<BzzFly> BzzFlies { get; set; }
+        public DbSet<Item> Items { get; set; }
+        public DbSet<Berry> Berries { get; set; }
+        public DbSet<RedPotion> RedPotions { get; set; }
+        public DbSet<BluePotion> BluePotions { get; set; }
         public DbSet<ScoreRecord> ScoreRecords { get; set; }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer(
-                "server=(LocalDB)\\MSSQLLocalDB;Initial Catalog=SmurfGameDB;Integrated Security=true");
+            optionsBuilder.UseSqlServer("server=(LocalDB)\\MSSQLLocalDB;Initial Catalog=SmurfGameDB;Integrated Security=true");
         }
 
         public static void EnsureCreated()

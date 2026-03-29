@@ -83,7 +83,7 @@ namespace TesterSmurfGame
                 int valeur = 0;
                 if (i is Berry be) valeur = be.PointsDeSoin;
                 else if (i is RedPotion rp) valeur = rp.PointsDeSoin;
-                else if (i is BluePotion bp) valeur = bp.PointsDeSoinGlobal;
+                else if (i is BluePotion bp) valeur = bp.PointsDeSoin;
 
                 string owner = i.Smurf != null ? i.Smurf.Nom : "Libre";
 

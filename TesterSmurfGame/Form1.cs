@@ -169,7 +169,7 @@ namespace TesterSmurfGame
                 case 1: item = new RedPotion { PositionX=(int)numItemX.Value, PositionY=(int)numItemY.Value,
                     PointsDeSoin=(int)numItemValeur.Value }; break;
                 default: item = new BluePotion { PositionX=(int)numItemX.Value, PositionY=(int)numItemY.Value,
-                    PointsDeSoinGlobal=(int)numItemValeur.Value, SmurfId=owner?.Id }; break;
+                    PointsDeSoin=(int)numItemValeur.Value, SmurfId=owner?.Id }; break;
             }
             GameManager.AddItem(item);
             AfficherSucces($"✅ {cmbTypeItem.Text} ajouté en ({numItemX.Value},{numItemY.Value}).");

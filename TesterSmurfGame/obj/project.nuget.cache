@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "kzHGSmMwcoE=",
+  "dgSpecHash": "za+IsVo0Kp0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\amals\\Desktop\\1\\TesterSmurfGame\\TesterSmurfGame.csproj",
+  "projectFilePath": "C:\\Users\\amals\\Desktop\\SmurfGame\\TesterSmurfGame\\TesterSmurfGame.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\amals\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\amals\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
