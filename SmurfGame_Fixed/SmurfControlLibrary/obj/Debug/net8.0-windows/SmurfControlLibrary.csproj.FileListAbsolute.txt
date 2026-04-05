@@ -1,0 +1,17 @@
+F:\SmurfGame_Fixed\SmurfControlLibrary\bin\Debug\net8.0-windows\SmurfControlLibrary.deps.json
+F:\SmurfGame_Fixed\SmurfControlLibrary\bin\Debug\net8.0-windows\SmurfControlLibrary.dll
+F:\SmurfGame_Fixed\SmurfControlLibrary\bin\Debug\net8.0-windows\SmurfControlLibrary.pdb
+F:\SmurfGame_Fixed\SmurfControlLibrary\bin\Debug\net8.0-windows\SmurfGame.dll
+F:\SmurfGame_Fixed\SmurfControlLibrary\bin\Debug\net8.0-windows\SmurfGame.pdb
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfControlLibrary.csproj.AssemblyReference.cache
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfControlLibrary.SmurfUc.resources
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfControlLibrary.csproj.GenerateResource.cache
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfControlLibrary.GeneratedMSBuildEditorConfig.editorconfig
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfControlLibrary.AssemblyInfoInputs.cache
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfControlLibrary.AssemblyInfo.cs
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfControlLibrary.csproj.CoreCompileInputs.cache
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfCon.1FB360C0.Up2Date
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfControlLibrary.dll
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\refint\SmurfControlLibrary.dll
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\SmurfControlLibrary.pdb
+F:\SmurfGame_Fixed\SmurfControlLibrary\obj\Debug\net8.0-windows\ref\SmurfControlLibrary.dll

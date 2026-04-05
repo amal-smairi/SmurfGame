@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="CharacterSelectForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form2_Designer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GameGridForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GameGridForm_Designer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GameResultDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LeaderboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainMenuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
